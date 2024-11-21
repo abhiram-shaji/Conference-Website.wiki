@@ -1,5 +1,3 @@
-## **Home Component**
-
 The `Home` component is a React functional component designed to render the homepage of a website. It includes sections for a heading, conference details, programs, and additional customizable sections.
 
 ---
