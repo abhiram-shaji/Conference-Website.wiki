@@ -1,6 +1,3 @@
-## Sidebar
-
----
 ### **Conference Website for Comox Valley Writers Society Documentation**
 
 #### **React Components**
@@ -25,4 +22,3 @@
 - [**addToGoogleSheet Function**](https://github.com/abhiram-shaji/Conference-Website/wiki/addToGoogleSheet-Function)
 - [**menuItems**](https://github.com/abhiram-shaji/Conference-Website/wiki/menuItems)
 
----
