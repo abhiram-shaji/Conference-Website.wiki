@@ -1,5 +1,3 @@
-## **`useEventCart` Hook**
-
 The `useEventCart` hook is a custom React hook for managing an event cart. It handles the selection and deselection of events, calculates the total cost, manages modal visibility for payment, and provides helper functions to work with event data.
 
 ### **Dependencies**
