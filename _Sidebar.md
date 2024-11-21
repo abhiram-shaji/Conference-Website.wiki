@@ -1,14 +1,16 @@
+## Sidebar
+
+---
 ### **Conference Website for Comox Valley Writers Society Documentation**
 
-- [**Home**](https://github.com/abhiram-shaji/Conference-Website/wiki)
+#### **React Components**
+
+- [**Home Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Home-Component)
 - [**About Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/About-Component)
-- [**addToGoogleSheet Function**](https://github.com/abhiram-shaji/Conference-Website/wiki/addToGoogleSheet-Function)
 - [**Conference Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Conference-Component)
 - [**Event Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Event-Component)
 - [**Footer Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Footer-Component)
-- [**Home Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Home-Component)
 - [**Logo Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Logo-Component)
-- [**menuItems**](https://github.com/abhiram-shaji/Conference-Website/wiki/menuItems)
 - [**Payment Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Payment-Component)
 - [**Profile Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Profile-Component)
 - [**Programs Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Programs-Component)
@@ -17,3 +19,10 @@
 - [**SiderComponent**](https://github.com/abhiram-shaji/Conference-Website/wiki/SiderComponent)
 - [**Status Component**](https://github.com/abhiram-shaji/Conference-Website/wiki/Status-Component)
 - [**useEventCart Hook**](https://github.com/abhiram-shaji/Conference-Website/wiki/useEventCart-Hook)
+
+#### **Node.js / Backend**
+
+- [**addToGoogleSheet Function**](https://github.com/abhiram-shaji/Conference-Website/wiki/addToGoogleSheet-Function)
+- [**menuItems**](https://github.com/abhiram-shaji/Conference-Website/wiki/menuItems)
+
+---
